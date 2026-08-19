@@ -7,6 +7,7 @@ Aplicación **Full-Stack** para el registro y visualización de gastos personale
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat&logo=mongodb&logoColor=white)
 ![Jest](https://img.shields.io/badge/Jest-C21325?style=flat&logo=jest&logoColor=white)
 ![Chart.js](https://img.shields.io/badge/Chart.js-FF6384?style=flat&logo=chart.js&logoColor=white)
+![Tests](https://github.com/alexia-baco/gestor-gastos/actions/workflows/tests.yml/badge.svg)
 
 ---
 
