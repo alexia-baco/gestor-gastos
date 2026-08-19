@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gestor de Gastos</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+
+  <h1>Gestor de Gastos</h1>
+
+  <form id="form-gasto">
+    <input type="text" id="nombre" placeholder="Nombre del gasto" required>
+    <input type="number" id="cantidad" placeholder="Cantidad (€)" step="0.01" required>
+    <select id="categoria" required>
+      <option value="">Selecciona categoría</option>
+      <option value="Alimentación">Alimentación</option>
+      <option value="Transporte">Transporte</option>
+      <option value="Ocio">Ocio</option>
+      <option value="Vivienda">Vivienda</option>
+      <option value="Salud">Salud</option>
+      <option value="Otros">Otros</option>
+    </select>
+    <button type="submit">Añadir gasto</button>
+  </form>
+
+  <canvas id="grafica-gastos"></canvas>
+
+  <ul id="lista-gastos"></ul>
+
+  <script src="script.js"></script>
+</body>
+</html>
