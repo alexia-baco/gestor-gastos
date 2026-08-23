@@ -56,29 +56,20 @@ npm test
 
 ## 📂 Estructura del proyecto
 
+```
 gestor-gastos/
-
 ├── backend/
-
 │ ├── models/ # Esquema de Mongoose (Gasto)
-
 │ ├── routes/ # Rutas de la API REST
-
 │ ├── tests/ # Tests con Jest + Supertest
-
 │ ├── app.js # Configuración de la app Express
-
 │ ├── server.js # Punto de entrada del servidor
-
 │ └── .env.example # Variables de entorno necesarias
-
 └── frontend/
-
 ├── index.html
-
 ├── style.css
-
 └── script.js
+```
 
 
 ## 🚀 Cómo ejecutarlo en local
